@@ -19,7 +19,7 @@ from scholarly._proxy_generator import MaxTriesExceededException
 
 # >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
 # 1) COLOQUE SUA CHAVE AQUI (ScraperAPI)
-SCRAPERAPI_TOKEN = "a79ecee9518208663005771873079830"  # ex.: "a1b2c3d4..."
+SCRAPERAPI_TOKEN = "SUA_CHAVE_AQUI"  # ex.: "a1b2c3d4..."
 # <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
 
 # 2) Parâmetros da busca
@@ -208,3 +208,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
